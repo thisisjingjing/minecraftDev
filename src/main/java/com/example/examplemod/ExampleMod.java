@@ -104,7 +104,7 @@ public final class ExampleMod {
     private static void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.accept(EXAMPLE_BLOCK_ITEM);
-            event.accept(ModItems.POOP_ITEM);
+            event.accept(POOP_ITEM);
         }
     }
 
